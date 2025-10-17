@@ -1,0 +1,99 @@
+{
+  "transport": [
+    {
+      "id": "car_petrol",
+      "name": "Car - petrol (average)",
+      "unit": "km",
+      "value": 0.192,
+      "description": "Average midsize petrol car"
+    },
+    {
+      "id": "car_electric",
+      "name": "Car - electric",
+      "unit": "km",
+      "value": 0.053,
+      "description": "Battery electric vehicle using average grid mix"
+    },
+    {
+      "id": "bus_city",
+      "name": "Bus - city",
+      "unit": "km",
+      "value": 0.082,
+      "description": "Typical city bus with average occupancy"
+    },
+    {
+      "id": "train_regional",
+      "name": "Train - regional",
+      "unit": "km",
+      "value": 0.041,
+      "description": "Regional rail with high occupancy"
+    },
+    {
+  "id": "flight_short",
+  "name": "Flight - short haul",
+  "unit": "km",
+  "value": 0.255,
+  "description": "Economy class short-haul flight"
+    }
+  ],
+  "food": [
+    {
+      "id": "meal_beef",
+      "name": "Meal with beef",
+      "unit": "meal",
+      "value": 5.0,
+      "description": "Beef-based meal"
+    },
+    {
+      "id": "meal_chicken",
+      "name": "Meal with chicken",
+      "unit": "meal",
+      "value": 1.6,
+      "description": "Chicken-based meal"
+    },
+    {
+      "id": "meal_vegetarian",
+      "name": "Vegetarian meal",
+      "unit": "meal",
+      "value": 0.9,
+      "description": "Vegetarian meal with dairy or eggs"
+    },
+    {
+      "id": "meal_vegan",
+      "name": "Vegan meal",
+      "unit": "meal",
+      "value": 0.7,
+      "description": "Plant-based meal"
+    }
+  ],
+  "energy": [
+    {
+      "id": "electricity_grid",
+      "name": "Electricity (grid average)",
+      "unit": "kwh",
+      "value": 0.233,
+      "description": "Average grid electricity mix"
+    },
+    {
+      "id": "electricity_renewable",
+      "name": "Electricity (green tariff)",
+      "unit": "kwh",
+      "value": 0.05,
+      "description": "Renewably sourced electricity"
+    },
+    {
+      "id": "natural_gas",
+      "name": "Natural gas heating",
+      "unit": "kwh",
+      "value": 0.184,
+      "description": "Domestic natural gas"
+    },
+    {
+      "id": "heating_oil",
+      "name": "Heating oil",
+      "unit": "kwh",
+      "value": 0.25,
+      "description": "Residential heating oil"
+    }
+  ]
+}
